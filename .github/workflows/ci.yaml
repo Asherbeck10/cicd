@@ -29,6 +29,8 @@ jobs:
         run: npm run typecheck
 
       - name: run tests
+        env:
+          WELCOME_MESSAGE: ${{vars.WELCOME_MESSAGE}}
         run: npm run test
 
       - name: build application
